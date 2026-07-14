@@ -21,7 +21,7 @@
 | Projet | Description | Stack |
 |--------|-------------|-------|
 | [**Canoë Horizon**](https://canoe-horizon.pages.dev) *(client · code privé)* | Vitrine + réservation en ligne + back-office (planning, CA) · sécurité RLS Supabase, serverless, captcha · **en production** | `JavaScript` `Supabase` `Cloudflare` |
-| [**Canoë Montana**](https://github.com/Benyachou/canoe-montana) | PWA de réservation offline-first (Service Worker + sync Supabase multi-appareils) · [démo](https://canoe-montana.pages.dev) | `Supabase` `PostgreSQL` `PWA` |
+| [**Canoë Montana**](https://canoe-montana.pages.dev) *(client · code privé)* | PWA de réservation offline-first (Service Worker + sync Supabase multi-appareils), utilisée quotidiennement sur le terrain | `Supabase` `PostgreSQL` `PWA` |
 | [**WoW-Translator-Bot**](https://github.com/Benyachou/WoW-Translator-Bot) | Bot de traduction LLM sur 300 000+ termes · pipeline de validation (−40 % d'erreurs) · prod 24/7 | `Python` `Gemini API` |
 | [**Festino**](https://github.com/Benyachou/Festino) | ERP de gestion d'agence événementielle — CRM, devis, partenaires, audit sécu | `Django` `Docker` `PostgreSQL` `pytest` |
 | [**al-awqat**](https://github.com/Benyachou/al-awqat) | App Flutter multi-plateforme (Android + Windows), 100 % hors-ligne, CI/CD automatisé | `Flutter` `Dart` `GitHub Actions` |
